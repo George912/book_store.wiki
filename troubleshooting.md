@@ -18,3 +18,18 @@ http://oradir.blogspot.com/2010/07/ufeff.html
 
 ***
 
+### derby Error: Could not find or load main class org.apache.derby.tools.sysinfo
+http://www.sql.ru/forum/1134244/vopros-po-zapusku-ij-tool-dlya-derby-db
+
+***
+
+### derby java.security.AccessControlException: access denied ("java.net.SocketPermission" "localhost:1527" "listen,resolve")
+https://stackoverflow.com/questions/39567405/java-security-accesscontrolexception-access-denied-java-net-socketpermission
+
+***
+
+### Standardized schema generation and data loading with JPA 2.1
+https://www.thoughts-on-java.org/standardized-schema-generation-data-loading-jpa-2-1/
+
+***
+
