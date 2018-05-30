@@ -33,3 +33,8 @@ https://www.thoughts-on-java.org/standardized-schema-generation-data-loading-jpa
 
 ***
 
+### derby error IJ: Unable to establish connection
+https://stackoverflow.com/questions/24440222/derby-classpath-cant-connect-to-database
+
+***
+
