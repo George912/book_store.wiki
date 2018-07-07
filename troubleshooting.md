@@ -44,5 +44,5 @@ https://stackoverflow.com/questions/882295/maven-compilation-error-duplicate-cla
 ***
 
 ### NoSuchMethodError: org.jboss.weld.context.AbstractUnboundContext
-https://github.com/BrynCooke/cdi-unit/issues/38
+https://github.com/BrynCooke/cdi-unit/issues/38 <br/>
 Comment dependency for weld-se
