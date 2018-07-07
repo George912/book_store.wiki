@@ -38,3 +38,5 @@ https://stackoverflow.com/questions/24440222/derby-classpath-cant-connect-to-dat
 
 ***
 
+### maven EclipseLink duplicate class
+https://stackoverflow.com/questions/882295/maven-compilation-error-duplicate-classes
