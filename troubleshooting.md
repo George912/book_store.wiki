@@ -40,3 +40,9 @@ https://stackoverflow.com/questions/24440222/derby-classpath-cant-connect-to-dat
 
 ### maven EclipseLink duplicate class
 https://stackoverflow.com/questions/882295/maven-compilation-error-duplicate-classes
+
+***
+
+### NoSuchMethodError: org.jboss.weld.context.AbstractUnboundContext
+https://github.com/BrynCooke/cdi-unit/issues/38
+Comment dependency for weld-se
