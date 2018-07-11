@@ -53,3 +53,8 @@ Comment dependency for weld-se
 ### javax.naming.NoInitialContextException: Need to specify class name in environment or system property, or as an applet parameter, or in an application resource file:  java.naming.factory.initial<br/>
 https://stackoverflow.com/questions/1525385/noinitialcontextexception-error<br/>
 https://community.oracle.com/thread/3701850
+
+***
+
+### ava.lang.ClassNotFoundException: com.sun.appserv.naming.S1ASCtxFactory<br />
+https://stackoverflow.com/questions/4311157/glassfish-v3-x-and-remote-standalone-client
