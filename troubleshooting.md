@@ -46,3 +46,8 @@ https://stackoverflow.com/questions/882295/maven-compilation-error-duplicate-cla
 ### NoSuchMethodError: org.jboss.weld.context.AbstractUnboundContext
 https://github.com/BrynCooke/cdi-unit/issues/38 <br/>
 Comment dependency for weld-se
+
+***
+
+### javax.naming.NoInitialContextException: Need to specify class name in environment or system property, or as an applet parameter, or in an application resource file:  java.naming.factory.initial<br/>
+https://stackoverflow.com/questions/1525385/noinitialcontextexception-error
