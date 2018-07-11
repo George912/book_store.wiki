@@ -14,7 +14,8 @@ https://javatalks.ru/topics/47786
 ***
 
 ### Lexical error at line 1, column 1.  Encountered: "\ufeff"
-http://oradir.blogspot.com/2010/07/ufeff.html
+http://oradir.blogspot.com/2010/07/ufeff.html<br/>
+https://community.oracle.com/thread/3701850
 
 ***
 
