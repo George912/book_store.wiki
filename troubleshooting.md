@@ -51,4 +51,5 @@ Comment dependency for weld-se
 ***
 
 ### javax.naming.NoInitialContextException: Need to specify class name in environment or system property, or as an applet parameter, or in an application resource file:  java.naming.factory.initial<br/>
-https://stackoverflow.com/questions/1525385/noinitialcontextexception-error
+https://stackoverflow.com/questions/1525385/noinitialcontextexception-error<br/>
+https://community.oracle.com/thread/3701850
